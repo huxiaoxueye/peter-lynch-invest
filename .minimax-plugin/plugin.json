@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "peter-lynch-invest",
+  "displayName": "彼得·林奇智能投资系统",
+  "version": "1.0.0",
+  "description": "基于彼得·林奇框架的 A 股与港股单票诊断及市场筛选 Mini App。",
+  "author": "User",
+  "icon": "icon.png",
+  "category": "Business",
+  "exampleQueries": [
+    "打开彼得·林奇智能投资系统",
+    "诊断贵州茅台 600519",
+    "筛选值得关注的 A 股"
+  ],
+  "apps": [],
+  "mcpServers": [],
+  "skills": []
+}
